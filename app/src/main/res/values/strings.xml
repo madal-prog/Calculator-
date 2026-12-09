@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Craft Calc</string>
+    <string name="app_title">Craft Calculator</string>
+    <string name="app_subtitle">Precision Atelier</string>
+    <string name="dp_content_description">App front portrait display picture</string>
+    <string name="toggle_theme">Switch theme</string>
+    <string name="toggle_history">Calculation history</string>
+    <string name="toggle_scientific">Scientific keys</string>
+    <string name="close">Close</string>
+    <string name="clear_history">Clear all</string>
+    <string name="history_title">Calculation Ledger</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Your evaluated expressions will appear here for quick reuse.</string>
+    <string name="copy_result">Copy result</string>
+    <string name="copied_feedback">Copied to clipboard</string>
+    <string name="deg_mode">DEG</string>
+    <string name="rad_mode">RAD</string>
+    <string name="error_syntax">Check expression</string>
+    <string name="error_math">Cannot divide by zero</string>
+    <string name="error_domain">Out of domain</string>
+    <string name="front_showcase_title">Craft Calculator</string>
+    <string name="front_showcase_caption">Bespoke Violet Atelier Edition</string>
+    <string name="tap_to_use">Tap entry to load</string>
+    <string name="backspace_desc">Delete last character</string>
+    <string name="clear_all_desc">Clear expression</string>
+    <string name="equals_desc">Evaluate expression</string>
+    <string name="theme_system">Auto</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+</resources>

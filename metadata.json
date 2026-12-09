@@ -1,0 +1,8 @@
+{
+  "name": "Remix Craft Calc",
+  "description": "A refined Craft Calculator Android app featuring a bespoke Violet Evergarden DP front showcase, live expression evaluation, scientific functions, and calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
